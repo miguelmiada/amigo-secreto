@@ -8,7 +8,7 @@ function adicionar() {
         return;
     }
 
-     if (amigos.include(amigo.value)){
+     if (amigos.includes(amigo.value)){
         alert('Nome já adicionado');
         return;
     }
